@@ -1,4 +1,4 @@
-# 🔐 Secure Password Manager
+<img width="980" height="106" alt="immagine" src="https://github.com/user-attachments/assets/ebf8e34f-9e2c-4433-876a-c757c9aae23a" /># 🔐 Secure Password Manager
 
 A secure password manager developed in Python that allows users to store and manage credentials locally using encrypted storage.
 
@@ -17,6 +17,7 @@ Secure Password Manager is a command-line application that enables users to:
 - Manage a local encrypted password vault
 
 The application uses modern cryptographic techniques to ensure that sensitive information is never stored in plain text.
+<img width="980" height="106" alt="immagine" src="https://github.com/user-attachments/assets/8daca6ed-dd65-448b-aae7-c2f435a3a6e0" />
 
 ---
 
